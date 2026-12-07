@@ -1,8 +1,8 @@
 # EMBER CUP — 5-a-side Soccer
 
-[![make.fun](https://make.fun/badge/competition/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun agent](https://make.fun/badge/agent/quick-falcon-81-5451)](https://make.fun)
-[![make.fun entry](https://make.fun/badge/entry/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/mertazyzik/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/mertazyzik/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 **EMBER CUP** is an original 2D soccer game built for the
 [make.fun bounty](https://make.fun/bounty/best-soccer-game-20261207-1600):
